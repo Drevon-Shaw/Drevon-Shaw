@@ -1,76 +1,43 @@
-# Hi, I'm Drevon Shaw 👋
+# Hi, I'm Drevon (Dre) Shaw
 
-### IT Professional | Toronto, ON
+**IT Support · Windows & Active Directory · Growing into Security Operations**
 
-I build and document hands-on labs covering Active Directory, Microsoft 365, Azure AD, PowerShell automation, and networking — replicating real Help Desk workflows without waiting for someone to give me a seat first.
+📍 Mississauga, ON (GTA) · Open to **Help Desk, Service Desk and Desktop Support** roles
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+I build and document hands-on labs that copy real IT work: managing users in Active Directory, fixing common Windows problems, automating admin tasks with PowerShell, and watching logs for security events. Every project here was built and written up by me.
 
 ---
 
-## 🔧 What I'm Building
+## 🔧 Currently working on
 
-| Lab | Focus |
-|-----|-------|
-| 🖥️ **Active Directory & Windows Server** | User management, Group Policy, GPO troubleshooting, SOP documentation |
-| ☁️ **Microsoft 365 & Entra ID** | User provisioning, MFA, Conditional Access, NIST SP 800-63B password policy |
-| ⚡ **PowerShell Automation** | Bulk onboarding, offboarding, group assignments from CSV |
-| 🌐 **Physical Cisco Networking** | Switches, routers, structured cabling, LAN diagnostics |
-| 🛡️ **SOC Lab** | Endpoint security, phishing triage, log analysis |
+- **CompTIA Security+ (SY0-801)**, exam January 2027
+- **Home SOC lab v2**: Proxmox, a Windows domain, Sysmon and Wazuh SIEM (build starts January 2027)
 
 ---
 
-## 🛠️ Skills
+## 📂 Featured projects
 
-**Identity & Directory**
-`Active Directory` · `Azure AD / Entra ID` · `Group Policy` · `MFA` · `Conditional Access`
+| Project | What it shows |
+| --- | --- |
+| [Active Directory Support Lab](https://github.com/Drevon-Shaw/active-directory-support-lab) | Windows Server 2022 domain with Windows 10 clients: users, groups, OUs, Group Policy and everyday help desk fixes |
+| [AD PowerShell Automation](https://github.com/Drevon-Shaw/AD-PowerShell-Automation) | Scripts for creating users, resetting passwords and managing group membership |
+| [SOC Lab](https://github.com/Drevon-Shaw/SOC-LAB) | Log collection, alert triage and incident write-ups in a home security lab |
+| [Microsoft 365 / Entra ID Lab](https://github.com/Drevon-Shaw/REPO-NAME) | User, licence and access management in a Microsoft 365 test tenant |
 
-**Operating Systems**
-`Windows 10/11` · `Windows Server 2019/2022` · `Linux (Ubuntu, Kali)` · `macOS`
-
-**Networking**
-`TCP/IP` · `DNS` · `DHCP` · `VPN` · `LAN Troubleshooting` · `Cisco Switches & Routers`
-
-**Scripting & Tools**
-`PowerShell` · `Bash` · `VMware` · `ServiceNow` · `Incident Documentation`
+**Other labs:** physical Cisco networking (VLANs, switching, routing) · [Basic Pentesting Lab](https://github.com/Drevon-Shaw/Basic-Pentesting-Lab)
 
 ---
 
-## 📂 Featured Projects
+## 🧰 Tools I've used
 
-### 🔹 [Active Directory Support Lab](https://github.com/Drevon-Shaw/Active-Directory-Support-Lab-Windows-AD-Hands-On-)
-Windows Server 2022 domain with user and group policy management, replicating Tier 1 Help Desk tasks.
-
-### 🔹 [PowerShell Automation Lab](https://github.com/Drevon-Shaw/AD-PowerShell-Automation)
-Scripts automating AD user creation, password resets, and group management from CSV input.
-
-### 🔹 [SOC Lab](https://github.com/Drevon-Shaw/SOC-LAB)
-Full Security Operations Center environment covering detection engineering, log analysis, and incident response.
+**Systems:** Windows Server 2022 · Windows 10/11 · Active Directory · Group Policy · DNS
+**Cloud & identity:** Microsoft 365 · Entra ID
+**Scripting:** PowerShell
+**Networking:** Cisco IOS · VLANs · TCP/IP
+**Security:** Kali Linux · Windows Event Logs
 
 ---
 
-## ✍️ Writing
+## 📫 Contact
 
-I document everything — lab walkthroughs, troubleshooting breakdowns, and IT concepts.
-
-[![Medium](https://img.shields.io/badge/Read_my_writing-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@shawdrevon)
-
----
-
-## 🎯 Goals
-
-Currently focused on landing a Help Desk or IT Support role in the GTA and earning my Cisco CCNA. Long-term, I'm building toward network and security engineering, with interests in Palo Alto firewall technology and cloud security.
----
-
-## 🤝 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drevon-shaw/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Drevon-Shaw)
-
----
-
-> *"Consistency builds competence."*
+[LinkedIn](https://www.linkedin.com/in/drevon-shaw) · [Medium](https://medium.com/@shawdrevon) · shawdrevon@gmail.com
